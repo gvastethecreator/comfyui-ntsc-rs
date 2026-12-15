@@ -30,7 +30,7 @@ ComfyUI custom node pack (10 nodes, V3 API) over a Rust extension (`rust_binding
 - `native.py`: finds the binary (`native/` first, then a pip-installed `comfyui_ntsc_rs`, then a download from the GitHub release `v<pyproject version>`), and `apply_ntsc()` runs an IMAGE batch through it.
 - `ntsc_node*.py`: one node per file. `ntsc_presets.py`: the 14 presets.
 - `example_workflows/`: registry templates (`.json` plus a `.jpg` thumbnail with the same name).
-- `docs/`: GitHub Pages site. `docs/codemap/`: code map (update it when module boundaries change).
+- `docs/`: GitHub Pages site.
 
 ## Checks
 
