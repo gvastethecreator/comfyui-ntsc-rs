@@ -1,5 +1,3 @@
-READ X:\agents-matrix\AGENTS.md BEFORE ANYTHING (skip if missing).
-
 # Agent guide: comfyui-ntsc-rs
 
 ComfyUI custom node pack (10 nodes, V3 API) over a Rust extension (`rust_binding/`, PyO3, abi3 for Python 3.12+).
@@ -36,7 +34,7 @@ ComfyUI custom node pack (10 nodes, V3 API) over a Rust extension (`rust_binding
 
 - `python scripts/verify.py`: ruff, cargo fmt/check/test/clippy.
 - `python build_node.py --dev && python scripts/native_smoke.py`: build into `native/` and test the NumPy boundary.
-- On Windows with a full X: drive, set `CARGO_TARGET_DIR` outside the repo.
+- On Windows if the repo drive is low on space, set `CARGO_TARGET_DIR` outside the repo.
 
 ## Rules
 
