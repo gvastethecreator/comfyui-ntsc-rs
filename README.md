@@ -98,7 +98,7 @@ Start with **Simple**. Use the chainable nodes when a workflow needs one isolate
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install numpy torch "maturin==1.16.0" "ruff==0.17.3"
+python -m pip install numpy torch "maturin==1.17.1" "ruff==0.17.8"
 python scripts/verify.py          # ruff, cargo fmt/check/test/clippy
 python build_node.py --dev        # fast build into native/
 python scripts/native_smoke.py    # load native/ like the node does and check the NumPy boundary

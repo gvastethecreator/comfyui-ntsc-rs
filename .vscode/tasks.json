@@ -5,7 +5,7 @@
       "label": "📦 deps",
       "type": "process",
       "command": "${command:python.interpreterPath}",
-      "args": ["-m", "pip", "install", "-e", ".[dev]"],
+      "args": ["-m", "pip", "install", "-r", "requirements.txt", "maturin==1.17.1", "ruff==0.17.8"],
       "problemMatcher": []
     },
     {
