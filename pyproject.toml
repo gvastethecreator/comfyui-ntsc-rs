@@ -11,7 +11,7 @@ requires-python = ">=3.12"
 dependencies = ["numpy>=1.25"]  # Keep in sync with requirements.txt (ComfyUI-Manager).
 keywords = ["comfyui", "ntsc", "vhs", "crt", "analog", "retro", "rust"]
 classifiers = [
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Operating System :: Microsoft :: Windows",
     "Operating System :: POSIX :: Linux",
     "Operating System :: MacOS",

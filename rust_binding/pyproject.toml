@@ -6,7 +6,7 @@ build-backend = "maturin"
 name = "comfyui_ntsc_rs"
 dynamic = ["version"]
 requires-python = ">=3.12"
-license = "MIT"
+license = "GPL-3.0-only"
 dependencies = ["numpy>=1.25"]
 
 [tool.maturin]

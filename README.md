@@ -9,7 +9,7 @@
   <a href="https://github.com/gvastethecreator/comfyui-ntsc-rs/actions/workflows/ci.yml"><img alt="CI status" src="https://shieldcn.dev/github/ci/gvastethecreator/comfyui-ntsc-rs.svg?workflow=ci&branch=main&variant=secondary&size=xs" /></a>
   <a href="https://comfyui-ntsc-rs.gvaste.dev/"><img alt="Project site" src="https://shieldcn.dev/badge/site-pages-243f8f.svg?variant=branded&size=xs" /></a>
   <a href="https://www.python.org/"><img alt="Python 3.12 or newer" src="https://shieldcn.dev/badge/Python-3.12%2B-3776AB.svg?logo=python&variant=branded&size=xs" /></a>
-    <a href="LICENSE"><img alt="MIT license" src="https://shieldcn.dev/github/license/gvastethecreator/comfyui-ntsc-rs.svg?variant=secondary&size=xs" /></a>
+    <a href="LICENSE"><img alt="GPL-3.0 license" src="https://shieldcn.dev/github/license/gvastethecreator/comfyui-ntsc-rs.svg?variant=secondary&size=xs" /></a>
 </p>
 
 Native VHS, CRT, and NTSC effects for ComfyUI. Ten nodes combine a Python UI layer with the vendored `ntsc-rs` signal processor compiled through Rust, PyO3, and Maturin.
@@ -121,4 +121,4 @@ If this project saves you time, you can [sponsor the work on GitHub](https://git
 
 ## License
 
-MIT. The vendored [ntsc-rs](https://github.com/valadaptive/ntsc-rs) is offered under MIT OR ISC OR Apache-2.0 and is used here under MIT; see [LICENSE](LICENSE) and [rust_binding/vendor/LICENSE-MIT](rust_binding/vendor/LICENSE-MIT).
+[GPL-3.0](LICENSE), like ComfyUI. The vendored [ntsc-rs](https://github.com/valadaptive/ntsc-rs) is offered under MIT OR ISC OR Apache-2.0 and is used here under MIT; see [COPYRIGHT.md](COPYRIGHT.md) and [rust_binding/vendor/LICENSE-MIT](rust_binding/vendor/LICENSE-MIT).
