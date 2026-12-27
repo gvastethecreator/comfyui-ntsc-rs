@@ -7,14 +7,14 @@
 
 <p align="center">
   <a href="https://github.com/gvastethecreator/comfyui-ntsc-rs/actions/workflows/ci.yml"><img alt="CI status" src="https://shieldcn.dev/github/ci/gvastethecreator/comfyui-ntsc-rs.svg?workflow=ci&branch=main&variant=secondary&size=xs" /></a>
-  <a href="https://gvastethecreator.github.io/comfyui-ntsc-rs/"><img alt="Project site" src="https://shieldcn.dev/badge/site-pages-243f8f.svg?logo=githubpages&variant=branded&size=xs" /></a>
+  <a href="https://comfyui-ntsc-rs.gvaste.dev/"><img alt="Project site" src="https://shieldcn.dev/badge/site-pages-243f8f.svg?variant=branded&size=xs" /></a>
   <a href="https://www.python.org/"><img alt="Python 3.12 or newer" src="https://shieldcn.dev/badge/Python-3.12%2B-3776AB.svg?logo=python&variant=branded&size=xs" /></a>
     <a href="LICENSE"><img alt="MIT license" src="https://shieldcn.dev/github/license/gvastethecreator/comfyui-ntsc-rs.svg?variant=secondary&size=xs" /></a>
 </p>
 
 Native VHS, CRT, and NTSC effects for ComfyUI. Ten nodes combine a Python UI layer with the vendored `ntsc-rs` signal processor compiled through Rust, PyO3, and Maturin.
 
-[Project site](https://gvastethecreator.github.io/comfyui-ntsc-rs/) · [Source and issues](https://github.com/gvastethecreator/comfyui-ntsc-rs)
+[Project site](https://comfyui-ntsc-rs.gvaste.dev/) · [Source and issues](https://github.com/gvastethecreator/comfyui-ntsc-rs)
 
 - Process ComfyUI image tensors through the native YIQ signal pipeline.
 - Start quickly with 14 presets or expose more than 60 parameters.
@@ -91,7 +91,7 @@ Agents: follow [AGENTS.md](AGENTS.md).
 | NTSC-RS Global | Add snow, phase variation, and chroma delay. |
 | NTSC-RS Scale | Resize the image (presets or custom horizontal/vertical factors). |
 
-Start with **Simple**. Use the chainable nodes when a workflow needs one isolated effect family; put **Signal** first, because the other chainable nodes keep the signal stage neutral. Use **Advanced** only when every parameter must be exposed. The full input list is on the [project site](https://gvastethecreator.github.io/comfyui-ntsc-rs/#reference).
+Start with **Simple**. Use the chainable nodes when a workflow needs one isolated effect family; put **Signal** first, because the other chainable nodes keep the signal stage neutral. Use **Advanced** only when every parameter must be exposed. The full input list is on the [project site](https://comfyui-ntsc-rs.gvaste.dev/#reference).
 
 ## Development
 
